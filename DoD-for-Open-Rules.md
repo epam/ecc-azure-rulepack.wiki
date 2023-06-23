@@ -1,4 +1,3 @@
-# DoD - for Rules
 
 \* DoD (Definition of Done)
 
