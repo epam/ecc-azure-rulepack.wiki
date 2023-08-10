@@ -4,17 +4,17 @@ This page describes how to install and use **Cloud Custodian** for **Azure**. 
 ---
 
 ## Table of Contents
-1. [Pre-requisites](#Pre-requisites)  
-  1.1. [Install Python 3](#Install-Python-3)  
-  1.2. [Create your virtual environment](#Create-your-virtual-environment)  
-  1.3. [Install Cloud Custodian](#Install-Cloud-Custodian)  
-2. [Authentication & Access](#Authentication-&-Access)  
-  2.1. [Install Azure CLI and sign in](#Install-Azure-CLI-and-sign-in)  
-3. [Scan a project](#Scan-a-project)  
-  3.1. [Explore Cloud Custodian](#Explore-Cloud-Custodian)  
-  3.2. [Run a policy](#Run-a-policy)  
-  3.3. [Cross-region policies](#Cross-region-policies)  
-4. [Useful links](#Useful-links)
+1. [Pre-requisites](#pre-requisites)  
+  1.1. [Install Python 3](#install-python-3)  
+  1.2. [Create your virtual environment](#create-your-virtual-environment)  
+  1.3. [Install Cloud Custodian](#install-cloud-custodian)  
+2. [Authentication & Access](#authentication-&-access)  
+  2.1. [Install Azure CLI and sign in](#install-azure-cli-and-sign-in)  
+3. [Scan a project](#scan-a-project)  
+  3.1. [Explore Cloud Custodian](#explore-cloud-custodian)  
+  3.2. [Run a policy](#run-a-policy)  
+  3.3. [Cross-region policies](#cross-region-policies)  
+4. [Useful links](#useful-links)
 
 ---
 
@@ -178,5 +178,6 @@ You should also find a new policy directory with log and other files. The name o
 **Check the resources below to find more information about Cloud Custodian, Azure, and the rules:** 
 
 * Official Cloud Custodian documentation: https://cloudcustodian.io/; 
-* Official Azure documentation: https://docs.microsoft.com/ru-ru/azure/?product=featured;
-* Policies for analyzing Azure using Custodian: https://github.com/epam/ecc-azure-rulepack.git.
+* Official Azure documentation: https://docs.microsoft.com/ru-ru/azure/?product=featured; 
+* Policies for analyzing Azure using Custodian: https://github.com/epam/ecc-azure-rulepack.git; 
+* What is Cloud Custodian?: https://www.youtube.com/watch?v=bGtQiGQOkHs.
