@@ -209,7 +209,11 @@ CIS PostgreSQL 11 Benchmark 1.0.0 | 19
 EPAM | 20
 NIST SP 800-53 Rev. 5 | 21
 PCI DSS | 22
-CIS Microsoft Azure Foundations Benchmark v2.1.0 | 23
+CIS Kubernetes Benchmark v1.7.0 | 23
+CIS RedHat OpenShift Container Platform Benchmark v1.4.0 | 24
+CIS Amazon Web Services Foundations Benchmark v2.0.0 | 25
+CIS Google Kubernetes Engine (GKE) Benchmark v1.5.0 | 26
+CIS Microsoft Azure Foundations Benchmark v2.1.0 | 27
 
 <!--EndFragment-->
 </body>
