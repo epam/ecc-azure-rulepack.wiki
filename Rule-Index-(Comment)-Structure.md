@@ -214,6 +214,7 @@ CIS RedHat OpenShift Container Platform Benchmark v1.4.0 | 24
 CIS Amazon Web Services Foundations Benchmark v2.0.0 | 25
 CIS Google Kubernetes Engine (GKE) Benchmark v1.5.0 | 26
 CIS Microsoft Azure Foundations Benchmark v2.1.0 | 27
+CIS Azure Kubernetes Service (AKS) Benchmark v1.5.0 | 28
 
 <!--EndFragment-->
 </body>
