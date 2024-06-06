@@ -209,6 +209,7 @@ CIS PostgreSQL 11 Benchmark 1.0.0 | 19
 EPAM | 20
 NIST SP 800-53 Rev. 5 | 21
 PCI DSS | 22
+CIS Microsoft Azure Foundations Benchmark v2.1.0 | 23
 
 <!--EndFragment-->
 </body>
