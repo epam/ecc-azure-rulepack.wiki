@@ -129,6 +129,7 @@ Data deletion protection | 47
 Credentials not hardcoded | 48
 Backups enabled | 49
 High availability | 50
+Deprecation | 51
 
 <!--EndFragment-->
 </body>
