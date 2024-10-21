@@ -130,6 +130,13 @@ Credentials not hardcoded | 48
 Backups enabled | 49
 High availability | 50
 Deprecation | 51
+Service | 52
+Feature | 53
+Engine version	| 54
+Instance generation	| 55
+Runtime version	| 56
+Protocols	| 57
+Other | 58
 
 <!--EndFragment-->
 </body>
