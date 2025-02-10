@@ -223,6 +223,12 @@ CIS Amazon Web Services Foundations Benchmark v2.0.0 | 25
 CIS Google Kubernetes Engine (GKE) Benchmark v1.5.0 | 26
 CIS Microsoft Azure Foundations Benchmark v2.1.0 | 27
 CIS Azure Kubernetes Service (AKS) Benchmark v1.5.0 | 28
+CIS Amazon Web Services Foundations Benchmark v3.0.0 | 29
+CIS AWS EKS Benchmark v1.5.0 | 30
+CIS AWS End User Compute Services Benchmark v1.1.0 | 31
+CIS Oracle MySQL Enterprise Edition 8.0 Benchmark v1.3.0 | 32
+CIS Oracle Database 19 Benchmark v1.2.0 | 33
+CIS Microsoft Azure Foundations Benchmark v3.0.0 | 34
 
 <!--EndFragment-->
 </body>
