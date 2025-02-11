@@ -229,6 +229,7 @@ CIS AWS End User Compute Services Benchmark v1.1.0 | 31
 CIS Oracle MySQL Enterprise Edition 8.0 Benchmark v1.3.0 | 32
 CIS Oracle Database 19 Benchmark v1.2.0 | 33
 CIS Microsoft Azure Foundations Benchmark v3.0.0 | 34
+CIS Azure Kubernetes Service (AKS) Benchmark v1.6.0 | 35
 
 <!--EndFragment-->
 </body>
