@@ -232,6 +232,7 @@ CIS Microsoft Azure Foundations Benchmark v3.0.0 | 34
 CIS Azure Kubernetes Service (AKS) Benchmark v1.6.0 | 35
 CIS PostgreSQL 17 Benchmark v1.0.0 | 36
 CIS Microsoft Azure Storage Services Benchmark v1.0.0 | 37
+CIS Microsoft Azure Foundations Benchmark v4.0.0 | 38
 
 <!--EndFragment-->
 </body>
